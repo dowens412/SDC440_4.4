@@ -1,0 +1,6 @@
+@David_Owens_4._4_HostAddress = http://localhost:5074
+
+GET {{David_Owens_4._4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
