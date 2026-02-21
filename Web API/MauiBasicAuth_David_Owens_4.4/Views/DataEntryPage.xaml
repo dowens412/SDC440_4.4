@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiBasicAuth_David_Owens_4_4.Views.DataEntryPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Data Entry">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Label Text="David Owens" FontSize="24" FontAttributes="Bold" />
+            <Label Text="Please provide the following information:" FontSize="16" />
+
+            <Entry Placeholder="Item ID" Text="{Binding ItemId}" Keyboard="Text" />
+            <Entry Placeholder="Item Name" Text="{Binding ItemName}" Keyboard="Text" />
+            <Entry Placeholder="Item Description" Text="{Binding ItemDescription}" Keyboard="Text" />
+            
+            <Button Text="Load Saved Items" Command="{Binding LoadCommand}" />
+
+            <Button Text="Save" Command="{Binding SaveCommand}" />
+
+            <Label Text="{Binding Message}" TextColor="Red" FontSize="14" />
+
+            <Label Text="Saved Items:" FontAttributes="Bold" />
+
+            <CollectionView ItemsSource="{Binding Items}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <VerticalStackLayout Padding="10">
+                            <Label Text="{Binding ItemId}" FontAttributes="Bold" />
+                            <Label Text="{Binding ItemName}" />
+                            <Label Text="{Binding ItemDescription}" FontAttributes="Italic" />
+                        </VerticalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

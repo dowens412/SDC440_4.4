@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MauiBasicAuth_David_Owens_4.4", "MauiBasicAuth_David_Owens_4.4.csproj", "{7743A45A-EF94-4313-B21D-69CF093EB141}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7743A45A-EF94-4313-B21D-69CF093EB141}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7743A45A-EF94-4313-B21D-69CF093EB141}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7743A45A-EF94-4313-B21D-69CF093EB141}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7743A45A-EF94-4313-B21D-69CF093EB141}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8077BC70-ECBF-4250-8590-B9C7683A71BE}
+	EndGlobalSection
+EndGlobal

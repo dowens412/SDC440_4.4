@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="MauiBasicAuth_David_Owens_4_4.Views.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Login">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="12">
+
+            <Label Text="David Owens" FontSize="24" FontAttributes="Bold" />
+            <Label Text="Wk 4 Performance Assessment" FontSize="16" />
+
+            <Entry Placeholder="User Name"
+                   Text="{Binding Username}"
+                   Keyboard="Text" />
+
+            <Entry Placeholder="Password"
+                   Text="{Binding Password}"
+                   IsPassword="True" />
+
+            <HorizontalStackLayout Spacing="10">
+                <Button Text="Login" Command="{Binding LoginCommand}" />
+                <Button Text="Cancel" Command="{Binding CancelCommand}" />
+            </HorizontalStackLayout>
+
+            <Label Text="{Binding Message}"
+                   TextColor="Red"
+                   FontSize="14" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
